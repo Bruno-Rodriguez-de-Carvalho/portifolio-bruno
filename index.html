@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio Profissional de Bruno Rodriguez de Carvalho - Aluno de Ciência de Dados e IA no CEUB. Projetos, competências e contatos.">
+  <title>Bruno Rodriguez | Ciência de Dados & IA</title>
+  
+  <!-- Fontes do Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Principal (Caminho relativo obrigatório) -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Barra de Navegação -->
+  <header class="navbar" id="header">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Voltar ao início">
+        <span class="logo-accent">&lt;</span>BRUNO<span class="logo-accent"> /&gt;</span>
+      </a>
+      
+      <!-- Menu para Desktop -->
+      <nav class="nav-menu" aria-label="Menu principal">
+        <a href="#about" class="nav-link">Sobre</a>
+        <a href="#projects" class="nav-link">Projetos</a>
+        <a href="#skills" class="nav-link">Competências</a>
+        <a href="#contact" class="nav-link-btn">Contato</a>
+      </nav>
+
+      <!-- Botão Hambúrguer para Mobile -->
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu de navegação">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu Mobile Desdobrável -->
+  <div class="mobile-menu-overlay" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Menu móvel">
+      <a href="#about" class="mobile-link">Sobre</a>
+      <a href="#projects" class="mobile-link">Projetos</a>
+      <a href="#skills" class="mobile-link">Competências</a>
+      <a href="#contact" class="mobile-link btn">Contato</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Seção Hero -->
+    <section id="hero" class="hero-section">
+      <div class="grid-background"></div>
+      <div class="radial-glow-1"></div>
+      <div class="radial-glow-2"></div>
+      <div class="hero-container container">
+        <div class="hero-content fade-in-up">
+          <div class="badge">Disponível para treinamentos e projetos</div>
+          <h1 class="hero-title">
+            Transformando Dados em <span class="gradient-text">Inteligência</span>
+          </h1>
+          <p class="hero-subtitle">
+            Olá, eu sou o <strong>Bruno Rodriguez de Carvalho</strong>. Aluno de Ciência de Dados e IA no CEUB, focado no desenvolvimento de soluções analíticas, modelos preditivos e visualização de dados.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Ver Projetos</a>
+            <a href="#contact" class="btn btn-secondary">Entrar em contato</a>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator" aria-hidden="true">
+        <span class="mouse">
+          <span class="wheel"></span>
+        </span>
+        <span class="arrow"></span>
+      </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="about" class="about-section section-padding">
+      <div class="container grid-2">
+        <div class="about-image-wrapper reveal-left">
+          <div class="image-border-glow">
+            <img src="./imgs/profile.jpg" alt="Foto profissional de Bruno Rodriguez de Carvalho" class="profile-img">
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <h2 class="section-title">Sobre Mim</h2>
+          <div class="underline"></div>
+          <p class="about-description">
+            Sou estudante de <strong>Ciência de Dados e Inteligência Artificial no CEUB</strong> (atualmente no 2º semestre). Com uma sólida base acadêmica e paixão por tecnologia, dedico-me a compreender padrões, extrair insights de grandes volumes de dados e criar visualizações que orientam a tomada de decisões de negócios.
+          </p>
+          <p class="about-description">
+            Minha formação acadêmica formal no CEUB (período de 2025 a 2027) complementa uma busca contínua por inovação. Estou sempre atento a novas metodologias e oportunidades de aprendizado prático, com foco especial em treinamentos internos de empresas, onde posso aplicar conhecimentos de forma ágil e alinhada ao mercado.
+          </p>
+          
+          <!-- Educação / Formação -->
+          <div class="education-card">
+            <div class="edu-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+            </div>
+            <div class="edu-details">
+              <h3>Graduação em Ciência de Dados e IA</h3>
+              <p class="institution">CEUB - Centro Universitário de Brasília</p>
+              <span class="period">2025 - 2027 (Previsão de conclusão)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Projetos -->
+    <section id="projects" class="projects-section section-padding bg-alt">
+      <div class="container">
+        <div class="section-header text-center reveal-up">
+          <h2 class="section-title">Projetos em Destaque</h2>
+          <div class="underline center"></div>
+          <p class="section-subtitle">
+            Alguns dos meus trabalhos recentes focados em modelagem analítica e soluções de ciência de dados.
+          </p>
+        </div>
+        
+        <div class="projects-grid">
+          <!-- Projeto 1: Entrega RLS -->
+          <article class="project-card reveal-up">
+            <div class="project-image-fallback gradient-project-1">
+              <span class="project-badge">Análise Preditiva</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <div class="project-info">
+              <h3>Entrega RLS</h3>
+              <p class="project-text">
+                Implementação prática de modelos de Regressão Linear Simples (RLS) para análise estatística e previsão de dados estruturados. Projeto desenvolvido com foco no entendimento de variáveis de correlação.
+              </p>
+              <div class="project-tags">
+                <span>Estatística</span>
+                <span>Python</span>
+                <span>Regressão</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Bruno-Rodriguez-de-Carvalho/entrega_rls" target="_blank" rel="noopener noreferrer" class="project-btn" aria-label="Ver repositório do projeto Entrega RLS no GitHub">
+                  Ver Repositório 
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 2: Projeto Cinema -->
+          <article class="project-card reveal-up">
+            <div class="project-image-fallback gradient-project-2">
+              <span class="project-badge">Análise de Dados</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/></svg>
+            </div>
+            <div class="project-info">
+              <h3>Projeto Cinema</h3>
+              <p class="project-text">
+                Análise exploratória de dados voltada ao mercado cinematográfico. Processamento de dados de bilheteria, gêneros de filmes e popularidade para extração de tendências e padrões mercadológicos.
+              </p>
+              <div class="project-tags">
+                <span>SQL</span>
+                <span>Exploração de Dados</span>
+                <span>Power BI</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Bruno-Rodriguez-de-Carvalho/projeto_cinema" target="_blank" rel="noopener noreferrer" class="project-btn" aria-label="Ver repositório do Projeto Cinema no GitHub">
+                  Ver Repositório 
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Competências -->
+    <section id="skills" class="skills-section section-padding">
+      <div class="container">
+        <div class="section-header text-center reveal-up">
+          <h2 class="section-title">Minhas Competências</h2>
+          <div class="underline center"></div>
+          <p class="section-subtitle">
+            Tecnologias e ferramentas que domino e utilizo ativamente para resolver problemas com dados.
+          </p>
+        </div>
+
+        <div class="skills-grid reveal-up">
+          <!-- Competência 1: Python -->
+          <div class="skill-card">
+            <div class="skill-icon python-color">
+              <!-- Python-like code structure / dynamic icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+            </div>
+            <h3>Python</h3>
+            <p>Análise estatística, manipulação de conjuntos de dados e algoritmos de aprendizado de máquina.</p>
+          </div>
+
+          <!-- Competência 2: SQL -->
+          <div class="skill-card">
+            <div class="skill-icon sql-color">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+            </div>
+            <h3>SQL</h3>
+            <p>Consulta a banco de dados relacionais, modelagem, limpeza e estruturação de bases para análises complexas.</p>
+          </div>
+
+          <!-- Competência 3: Power BI -->
+          <div class="skill-card">
+            <div class="skill-icon pbi-color">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+            </div>
+            <h3>Microsoft Power BI</h3>
+            <p>Construção de dashboards interativos, relatórios analíticos dinâmicos e modelagem de dados com DAX.</p>
+          </div>
+
+          <!-- Competência 4: Linux -->
+          <div class="skill-card">
+            <div class="skill-icon linux-color">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 19.5A2.5 2.5 0 0 0 6.5 22H20M4 19.5V5A2.5 2.5 0 0 1 6.5 2.5H20M20 2v20"/></svg>
+            </div>
+            <h3>Linux</h3>
+            <p>Familiaridade com ambiente de terminal Unix, automação básica e gerenciamento de arquivos e pacotes.</p>
+          </div>
+
+          <!-- Competência 5: Git / GitHub -->
+          <div class="skill-card">
+            <div class="skill-icon git-color">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 15V9a4 4 0 0 0-4-4H9M6 9v6"/></svg>
+            </div>
+            <h3>Git &amp; GitHub</h3>
+            <p>Controle de versão e colaboração em repositórios, seguindo boas práticas de organização de código.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contact" class="contact-section section-padding bg-alt">
+      <div class="container grid-2">
+        <div class="contact-info reveal-left">
+          <h2 class="section-title">Vamos Conversar?</h2>
+          <div class="underline"></div>
+          <p class="contact-text">
+            Seja para oportunidades de estágio em ciência de dados e IA, projetos freelance ou treinamentos corporativos, meu canal está aberto.
+          </p>
+          
+          <div class="contact-details">
+            <!-- Email Link -->
+            <a href="mailto:bruno.rodriguez@sempreceub.com" class="contact-item" aria-label="Enviar e-mail para Bruno Rodriguez">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact-item-text">
+                <span>E-mail</span>
+                <strong>bruno.rodriguez@sempreceub.com</strong>
+              </div>
+            </a>
+
+            <!-- LinkedIn Link -->
+            <a href="https://www.linkedin.com/in/bruno-rodriguez-de-carvalho-97152b365" target="_blank" rel="noopener noreferrer" class="contact-item" aria-label="Visitar perfil do LinkedIn de Bruno Rodriguez">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div class="contact-item-text">
+                <span>LinkedIn</span>
+                <strong>bruno-rodriguez-de-carvalho-97152b365</strong>
+              </div>
+            </a>
+
+            <!-- Localização -->
+            <div class="contact-item location">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="contact-item-text">
+                <span>Localização</span>
+                <strong>Brasília, DF, Brasil</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulário de Contato -->
+        <div class="contact-form-wrapper reveal-right">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Nome Completo</label>
+              <input type="text" id="name" name="name" required placeholder="Ex: Maria Silva">
+            </div>
+            
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" required placeholder="Ex: maria@exemplo.com">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Mensagem</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Olá Bruno, gostaria de conversar sobre..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+              <span>Enviar Mensagem</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div class="form-status" id="form-status" role="alert" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Bruno Rodriguez de Carvalho. Todos os direitos reservados.</p>
+      <p class="footer-subtext">Desenvolvido com HTML5 semântico, CSS3 e Javascript puro.</p>
+    </div>
+  </footer>
+
+  <!-- JS Principal (Caminho relativo obrigatório) -->
+  <script src="./script.js"></script>
+</body>
+</html>
